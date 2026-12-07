@@ -23,7 +23,7 @@ Atualmente, estou dando meus primeiros passos no Front-end, estudando HTML, CSS 
 
 <div align="center">
 
-<a href="LINK_DO_REPOSITORIO">
+<a href="https://github.com/calebeganjao/travelgram-gallery">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=calebeganjao&repo=travelgram-galleryO&theme=tokyonight" />
 </a>
 
