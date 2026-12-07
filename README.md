@@ -1,6 +1,8 @@
-# 👋 Olá, eu sou o Caleb!
+# 👋 Olá, eu sou o Calebe!
 
-Sou estudante de desenvolvimento web e atualmente focado em aprender **HTML, CSS e JavaScript**, dando meus primeiros passos rumo ao **Front-end**.  
+Sou Designer em transição para a área de Tecnologia, explorando o universo do desenvolvimento de software e da computação em nuvem.
+
+Atualmente, estou dando meus primeiros passos no Front-end, estudando HTML, CSS e JavaScript, enquanto aprofundo meus conhecimentos em Computação em Nuvem, por meio da formação Cloud Computing da Escola da Nuvem.
 
 
 <div style="display: inline_block"><br>
@@ -12,7 +14,7 @@ Sou estudante de desenvolvimento web e atualmente focado em aprender **HTML, CSS
 
 <br><br>
 
-⭐ *Obrigado por visitar meu perfil! Sinta-se à vontade para olhar meus projetos.*
+
 
 
 
