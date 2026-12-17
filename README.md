@@ -1,9 +1,10 @@
 # 👋 Olá, eu sou o Calebe!
 
-Sou Designer em transição para a área de Tecnologia, explorando o universo do desenvolvimento de software e da computação em nuvem.
+Sou Designer em transição de carreira para a área de Tecnologia, direcionando meus estudos para Computação em Nuvem (Cloud Computing).
 
-Atualmente, estou dando meus primeiros passos no Front-end, estudando HTML, CSS e JavaScript, enquanto aprofundo meus conhecimentos em Computação em Nuvem, por meio da formação Cloud Computing da Escola da Nuvem.
+Atualmente, estou me aprofundando em AWS (Amazon Web Services) por meio da formação da Escola da Nuvem, estudando fundamentos de infraestrutura, redes, sistemas operacionais e serviços em nuvem.
 
+📚 Utilizo este espaço para documentar meus estudos, compartilhar laboratórios práticos e desenvolver projetos relacionados à computação em nuvem.
 
 <div style="display: inline_block"><br>
   <img align="center" alt="Rafa-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
